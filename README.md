@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:guswo4428@gmail.com">📬 guswo4428@gmail.com</a>
+  <a href="mailto:guswo4428@gmail.com">📬 guswo4428@catholic.ac.kr</a>
 </p>
 
 ---
